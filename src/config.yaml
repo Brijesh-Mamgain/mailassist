@@ -1,0 +1,25 @@
+app:
+  name: MailAssist
+  version: "0.1.0"
+  environment: development
+
+email:
+  provider: gmail
+  batch_size: 50
+  initial_sync_days: 30
+
+scheduler:
+  polling_interval_minutes: 5
+
+ai:
+  provider: openai
+  max_input_chars: 12000
+
+spam_policy:
+  auto_trash_enabled: false
+
+database:
+  url: "sqlite:///mailassist.db"
+
+logging:
+  level: INFO
